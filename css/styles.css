@@ -440,6 +440,98 @@ body {
     object-fit: cover;
 }
 
+/* Publications Section */
+.publications-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .publications-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.publication-box {
+    padding: 1.5rem;
+    border: 0.5px solid var(--gray-dim);
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+.publication-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.publication-type {
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 0.25rem 0.5rem;
+    border: 0.5px solid var(--gray-dim);
+    opacity: 0.7;
+}
+
+.publication-year {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    opacity: 0.5;
+}
+
+.publication-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+.publication-venue {
+    font-size: 11px;
+    opacity: 0.6;
+    margin-bottom: 0.25rem;
+}
+
+.publication-authors {
+    font-size: 10px;
+    opacity: 0.5;
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.publication-links {
+    display: flex;
+    gap: 1rem;
+    padding-top: 1rem;
+    border-top: 0.5px solid var(--gray-dim);
+}
+
+.pub-link {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--white);
+    text-decoration: none;
+    opacity: 0.6;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.pub-link:hover {
+    opacity: 1;
+}
+
+.pub-link i {
+    font-size: 12px;
+}
+
 .skills-footer {
     border-top: 0.5px solid var(--gray-light);
     display: grid;
